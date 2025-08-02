@@ -1,0 +1,11 @@
+{
+  "formatter": {
+    "ignore": ["**/js/alpine.min.js"],
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "linter": {
+    "ignore": ["**/js/alpine.min.js"]
+  }
+}

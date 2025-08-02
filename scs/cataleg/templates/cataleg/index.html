@@ -1,0 +1,15 @@
+{% extends 'cataleg/base.html' %}
+
+{% block content %}
+<div class="flex flex-row font-mono text-base-content bg-base-100">
+    {% include 'cataleg/sidebar.html' %}
+    <div>
+        <h1>Simple Software Catalog</h1>
+        <ul>
+        {% for projecte in object_list %}
+            <li>{{ projecte.name }}, {{ projecte.url }}</li>
+        {% endfor %}
+        </ul>
+    </div>
+</div>
+{% endblock content %}

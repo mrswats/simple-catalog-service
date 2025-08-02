@@ -1,0 +1,16 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="{% static 'cataleg/css/dist/styles.css' %}" rel="stylesheet">
+    <link rel="shortcut icon" type="image/png" href="{% static 'cataleg/favicon.ico' %}"/>
+    <script defer src="{% static '/cataleg/js/alpine.min.js' %}"></script>
+    <title>Cataleg</title>
+</head>
+<body>
+    {% block content %}{% endblock %}
+</body>
+</html>

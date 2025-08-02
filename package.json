@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "build-css": "tailwindcss -i scs/cataleg/static/cataleg/css/styles.css -o scs/cataleg/static/cataleg/css/dist/styles.css",
+    "watch-css": "yarn build-css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}

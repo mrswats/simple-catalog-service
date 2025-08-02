@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: RedHatMono;
+  font-style: mono;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("/static/cataleg/fonts/RedHatMono.woff2") format("woff2");
+}
+
+@theme {
+  --font-mono: "ReadHatMono", monospace;
+
+  --color-ice-500: #03045e;
+  --color-ice-400: #0077b6;
+  --color-ice-300: #00b4d8;
+  --color-ice-200: #90e0ef;
+  --color-ice-100: #caf0f8;
+
+  --color-primary: var(--color-ice-400);
+  --color-primary-content: #f8f9fa;
+  --color-secondary: ;
+  --color-secondary-content: ;
+  --color-accent: #d82400;
+  --color-accent-content: #495057;
+  --color-neutral: #463f3a;
+  --color-neutral-content: #f4f3ee;
+  --color-base-100: #212121;
+  --color-base-200: #363636;
+  --color-base-300: #4c4c4c;
+  --color-base-content: #e9ecef;
+  --color-info: #1982c4;
+  --color-info-content: #72a3c1;
+  --color-success: #8ac926;
+  --color-success-content: #a9c976;
+  --color-warning: #ffca3a;
+  --color-warning-content: #fce7ae;
+  --color-error: #ff595e;
+  --color-error-content: #fcb0b3;
+}
