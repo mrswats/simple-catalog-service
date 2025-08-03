@@ -1,0 +1,12 @@
+{% extends 'cataleg/base.html' %}
+
+{% block page %}
+<div class="flex flex-row font-mono text-base-content bg-base-100">
+    {% include 'cataleg/sidebar.html' %}
+    <div class="p-4 w-full">
+        <h1 class="text-3xl">{% block header %}{% endblock %}</h1>
+        {% block content %}
+        {% endblock content %}
+    </div>
+</div>
+{% endblock page %}

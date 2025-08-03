@@ -1,15 +1,24 @@
-{% extends 'cataleg/base.html' %}
+{% extends 'cataleg/base_with_sidebar.html' %}
+
+{% block header %}
+Simple Software Catalog
+{% endblock header %}
 
 {% block content %}
-<div class="flex flex-row font-mono text-base-content bg-base-100">
-    {% include 'cataleg/sidebar.html' %}
-    <div>
-        <h1>Simple Software Catalog</h1>
-        <ul>
+<table class="w-full my-4 border border-primary-content">
+    <thead>
+        <tr class="bg-base-300 h-12">
+            <th class="text-left">Nom del projecte</th>
+            <th class="text-left">URL</th>
+        </tr>
+    </thead>
+    <tbody class="odd:bg-base-200">
         {% for projecte in object_list %}
-            <li>{{ projecte.name }}, {{ projecte.url }}</li>
+        <tr>
+            <td>{{ projecte.name }}</td>
+            <td>{{ projecte.url }}</td>
+        </tr>
         {% endfor %}
-        </ul>
-    </div>
-</div>
+    </tbody>
+</table>
 {% endblock content %}

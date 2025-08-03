@@ -1,6 +1,19 @@
-<nav class="h-screen w-xs text-primary-content bg-primary sticky">
-    <ul>
-        <li>Projectes</li>
-        <li>Usuari</li>
-    </ul>
+<nav class="h-screen min-w-xs text-primary-content bg-primary sticky">
+    <div class="h-full flex flex-col">
+        <header class="w-full flex justify-center my-4">
+            <h1 class="text-2xl">Cataleg de projectes</h1>
+        </header>
+        <div class="flex flex-col grow">
+            {% include 'cataleg/sidebar_item.html' with name='projectes' %}
+            {% include 'cataleg/sidebar_item.html' with name='assumenda' %}
+            {% include 'cataleg/sidebar_item.html' with name='cupiditate' %}
+            {% include 'cataleg/sidebar_item.html' with name='dolorum' %}
+            {% include 'cataleg/sidebar_item.html' with name='quia' %}
+            {% include 'cataleg/sidebar_item.html' with name='voluptate' %}
+        </div>
+        <footer class="flex flex-col">
+            {% include 'cataleg/sidebar_item.html' with name='configuracio' %}
+            {% include 'cataleg/sidebar_item.html' with name='perfil' %}
+        </footer>
+    </div>
 </nav>
